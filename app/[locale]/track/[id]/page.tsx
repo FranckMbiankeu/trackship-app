@@ -9,21 +9,22 @@ import { trackShipment } from '@/lib/api/trackingAPI';
 import { Metadata } from 'next';
 
 interface TrackingPageProps {
-  params: {
+  params: Promise<{
     id: string;
     locale: string;
-  };
+  }>;
 }
 
 export async function generateMetadata({ params }: TrackingPageProps): Promise<Metadata> {
+  const { id } = await params;
   return {
-    title: `Sendung ${params.id} verfolgen - TrackShip`,
-    description: `Verfolgen Sie Ihre Sendung mit der Nummer ${params.id} in Echtzeit`,
+    title: `Sendung ${id} verfolgen - TrackShip`,
+    description: `Verfolgen Sie Ihre Sendung mit der Nummer ${id} in Echtzeit`,
   };
 }
 
 export default async function TrackingPage({ params }: TrackingPageProps) {
-  const { id, locale } = params;
+  const { id, locale } = await params;
 
   // Décode le tracking number
   const trackingNumber = decodeURIComponent(id);
