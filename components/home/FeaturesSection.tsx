@@ -61,40 +61,41 @@ const features = [
 
 export const FeaturesSection: React.FC = () => {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-32 bg-white">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
         {/* En-tête */}
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+        <div className="text-center mb-20">
+          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-6">
             Warum{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-600">
               TrackShip
             </span>
             ?
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-xl sm:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Professionelles Paket-Tracking mit allen Features, die Sie brauchen
           </p>
         </div>
 
         {/* Grille de fonctionnalités */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
           {features.map((feature, index) => (
             <Card
               key={index}
               hover
               className="group transition-all duration-300"
+              padding="xl"
             >
               <div className="flex flex-col h-full">
                 <div
-                  className={`${feature.bgColor} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}
+                  className={`${feature.bgColor} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}
                 >
-                  <feature.icon className={`h-7 w-7 ${feature.color}`} />
+                  <feature.icon className={`h-8 w-8 ${feature.color}`} />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">
                   {feature.title}
                 </h3>
-                <p className="text-gray-600 flex-1">{feature.description}</p>
+                <p className="text-base text-gray-600 flex-1 leading-relaxed">{feature.description}</p>
               </div>
             </Card>
           ))}

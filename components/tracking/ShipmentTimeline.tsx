@@ -20,18 +20,18 @@ export const ShipmentTimeline: React.FC<ShipmentTimelineProps> = ({ events }) =>
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="flex items-center gap-2">
-          <Clock className="h-5 w-5" />
+        <CardTitle className="flex items-center gap-3">
+          <Clock className="h-6 w-6" />
           Sendungsverlauf
         </CardTitle>
       </CardHeader>
       <CardContent>
         <div className="relative">
           {/* Ligne verticale */}
-          <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-gray-200" />
+          <div className="absolute left-8 top-0 bottom-0 w-1 bg-gray-200" />
 
           {/* Liste des événements */}
-          <div className="space-y-6">
+          <div className="space-y-8">
             {events.map((event, index) => {
               const config = getStatusConfig(event.status);
               const IconComponent = Icons[config.icon as keyof typeof Icons] as React.ComponentType<{ className?: string }>;
@@ -41,7 +41,7 @@ export const ShipmentTimeline: React.FC<ShipmentTimelineProps> = ({ events }) =>
               return (
                 <div
                   key={event.id}
-                  className={`relative pl-16 animate-fade-in-up opacity-0`}
+                  className={`relative pl-24 animate-fade-in-up opacity-0`}
                   style={{
                     animationDelay: `${index * 100}ms`,
                     animationFillMode: 'forwards',
@@ -49,9 +49,9 @@ export const ShipmentTimeline: React.FC<ShipmentTimelineProps> = ({ events }) =>
                 >
                   {/* Point de contrôle */}
                   <div
-                    className={`absolute left-0 w-12 h-12 rounded-xl flex items-center justify-center transition-all ${
+                    className={`absolute left-0 w-16 h-16 rounded-2xl flex items-center justify-center transition-all ${
                       isFirst && isCompleted
-                        ? `bg-${config.color === 'success' ? 'green' : config.color === 'info' ? 'blue' : config.color === 'warning' ? 'amber' : 'red'}-500 shadow-lg scale-110`
+                        ? `bg-${config.color === 'success' ? 'green' : config.color === 'info' ? 'blue' : config.color === 'warning' ? 'amber' : 'red'}-500 shadow-strong scale-110`
                         : isCompleted
                         ? `bg-${config.color === 'success' ? 'green' : config.color === 'info' ? 'blue' : config.color === 'warning' ? 'amber' : 'red'}-100 border-2 border-${config.color === 'success' ? 'green' : config.color === 'info' ? 'blue' : config.color === 'warning' ? 'amber' : 'red'}-500`
                         : 'bg-white border-2 border-gray-300'
@@ -59,7 +59,7 @@ export const ShipmentTimeline: React.FC<ShipmentTimelineProps> = ({ events }) =>
                   >
                     {IconComponent && (
                       <IconComponent
-                        className={`h-6 w-6 ${
+                        className={`h-7 w-7 ${
                           isFirst && isCompleted
                             ? 'text-white'
                             : isCompleted
@@ -72,30 +72,30 @@ export const ShipmentTimeline: React.FC<ShipmentTimelineProps> = ({ events }) =>
 
                   {/* Contenu de l'événement */}
                   <div
-                    className={`bg-white rounded-lg p-4 hover:shadow-md transition-all cursor-pointer ${
+                    className={`bg-white rounded-2xl p-6 hover:shadow-medium transition-all cursor-pointer ${
                       isFirst ? 'border-2 border-indigo-200 bg-indigo-50' : 'border border-gray-200'
                     } ${!isCompleted ? 'opacity-50' : ''}`}
                   >
-                    <div className="flex items-start justify-between mb-2">
-                      <h4 className={`font-bold ${isCompleted ? 'text-gray-900' : 'text-gray-500'}`}>
+                    <div className="flex items-start justify-between mb-3">
+                      <h4 className={`font-bold text-lg ${isCompleted ? 'text-gray-900' : 'text-gray-500'}`}>
                         {event.statusLabel}
                       </h4>
                       {event.timestamp && (
-                        <span className="text-sm text-gray-500">
+                        <span className="text-base text-gray-500">
                           {formatDateTime(event.timestamp)}
                         </span>
                       )}
                     </div>
 
                     {event.description && (
-                      <p className={`text-sm mb-2 ${isCompleted ? 'text-gray-600' : 'text-gray-400'}`}>
+                      <p className={`text-base mb-3 leading-relaxed ${isCompleted ? 'text-gray-600' : 'text-gray-400'}`}>
                         {event.description}
                       </p>
                     )}
 
                     {event.location && (
-                      <div className="flex items-center gap-1.5 text-sm text-gray-500">
-                        <MapPin className="h-4 w-4" />
+                      <div className="flex items-center gap-2 text-base text-gray-500">
+                        <MapPin className="h-5 w-5" />
                         <span>{event.location}</span>
                       </div>
                     )}
