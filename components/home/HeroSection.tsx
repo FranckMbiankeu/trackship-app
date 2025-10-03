@@ -5,13 +5,15 @@
 'use client';
 
 import React, { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useRouter, useParams } from 'next/navigation';
 import { Search, Package2 } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { validateTrackingNumber } from '@/lib/utils/validators';
 
 export const HeroSection: React.FC = () => {
   const router = useRouter();
+  const params = useParams();
+  const locale = params?.locale as string || 'de';
   const [trackingNumber, setTrackingNumber] = useState('');
   const [error, setError] = useState('');
 
@@ -25,7 +27,7 @@ export const HeroSection: React.FC = () => {
     }
 
     setError('');
-    router.push(`/track/${encodeURIComponent(trackingNumber.trim())}`);
+    router.push(`/${locale}/track/${encodeURIComponent(trackingNumber.trim())}`);
   };
 
   return (
