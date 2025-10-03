@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "TrackShip",
+    "description": "Track your packages in real-time, anywhere in the world"
+  },
+  "nav": {
+    "home": "Home",
+    "track": "Track",
+    "services": "Services",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Sign in",
+    "signup": "Sign up"
+  },
+  "hero": {
+    "title": "Track Your {highlight} in Real-Time",
+    "titleHighlight": "Packages",
+    "subtitle": "Intelligent multi-carrier tracking with instant updates from over 200 countries.",
+    "searchPlaceholder": "Enter your tracking number (e.g. 1Z999AA10123456784)",
+    "searchButton": "Track",
+    "badge1": "Live Updates",
+    "badge2": "50+ Carriers",
+    "badge3": "🌍 200+ Countries"
+  },
+  "features": {
+    "title": "Why {highlight}?",
+    "titleHighlight": "TrackShip",
+    "subtitle": "Professional package tracking with all the features you need",
+    "realtime": {
+      "title": "Real-Time Tracking",
+      "description": "Get instant updates on your shipment status with precise location information."
+    },
+    "multiCarrier": {
+      "title": "Multi-Carrier Support",
+      "description": "Track packages from over 50 different shipping carriers worldwide in one place."
+    },
+    "notifications": {
+      "title": "Smart Notifications",
+      "description": "Stay informed with email and push notifications at every status change."
+    },
+    "history": {
+      "title": "Detailed History",
+      "description": "Complete timeline with all events, timestamps and locations of your shipment."
+    },
+    "multiple": {
+      "title": "Multiple Tracking",
+      "description": "Manage and track multiple shipments simultaneously with our intuitive dashboard."
+    },
+    "secure": {
+      "title": "Secure & Private",
+      "description": "Your data is safe with us. We respect your privacy and protect your information."
+    }
+  },
+  "carriers": {
+    "title": "Supported Shipping Carriers",
+    "subtitle": "Track packages from over 50 global and regional shipping services",
+    "more": "+ many more shipping carriers worldwide"
+  },
+  "stats": {
+    "title": "Numbers That Speak for Themselves",
+    "subtitle": "Thousands of users trust our service daily",
+    "dailyTracking": "Packages tracked daily",
+    "countries": "Countries covered",
+    "carriers": "Shipping carriers",
+    "accuracy": "Accuracy"
+  },
+  "cta": {
+    "title": "Ready to Track Your Packages?",
+    "subtitle": "Start for free now and get real-time updates for all your shipments",
+    "trackNow": "Track Now",
+    "learnMore": "Learn More",
+    "noCreditCard": "No credit card required",
+    "instantSetup": "Instant setup",
+    "cancelAnytime": "Cancel anytime"
+  },
+  "footer": {
+    "description": "Track your packages in real-time, anywhere in the world.",
+    "newsletter": {
+      "title": "Subscribe to Newsletter",
+      "description": "Get updates on your shipments and new features.",
+      "placeholder": "your@email.com",
+      "button": "Subscribe"
+    },
+    "about": {
+      "title": "About",
+      "aboutUs": "About Us",
+      "careers": "Careers",
+      "press": "Press",
+      "blog": "Blog"
+    },
+    "services": {
+      "title": "Services",
+      "tracking": "Package Tracking",
+      "calculator": "Shipping Calculator",
+      "api": "API",
+      "integration": "Integration"
+    },
+    "support": {
+      "title": "Support",
+      "helpCenter": "Help Center",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "status": "Status"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "imprint": "Imprint",
+      "cookies": "Cookies"
+    },
+    "copyright": "© {year} {appName}. All rights reserved.",
+    "madeWith": "Made with ❤️ for better package tracking"
+  },
+  "errors": {
+    "invalidTracking": "Invalid tracking number",
+    "minLength": "The tracking number must contain at least {min} characters",
+    "maxLength": "The tracking number cannot exceed {max} characters",
+    "alphanumeric": "The tracking number can only contain letters, numbers and hyphens",
+    "notFound": "Shipment not found",
+    "serverError": "An error occurred. Please try again later."
+  },
+  "status": {
+    "orderReceived": "Order Received",
+    "processing": "Processing",
+    "pickedUp": "Picked Up",
+    "inTransit": "In Transit",
+    "customs": "Customs Clearance",
+    "outForDelivery": "Out for Delivery",
+    "delivered": "Delivered",
+    "exception": "Exception"
+  }
+}

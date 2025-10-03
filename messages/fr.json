@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "TrackShip",
+    "description": "Suivez vos colis en temps réel, partout dans le monde"
+  },
+  "nav": {
+    "home": "Accueil",
+    "track": "Suivre",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "login": "Se connecter",
+    "signup": "S'inscrire"
+  },
+  "hero": {
+    "title": "Suivez vos {highlight} en temps réel",
+    "titleHighlight": "Colis",
+    "subtitle": "Tracking intelligent multi-transporteurs avec mises à jour instantanées depuis plus de 200 pays.",
+    "searchPlaceholder": "Entrez votre numéro de suivi (ex. 1Z999AA10123456784)",
+    "searchButton": "Suivre",
+    "badge1": "Mises à jour en direct",
+    "badge2": "50+ Transporteurs",
+    "badge3": "🌍 200+ Pays"
+  },
+  "features": {
+    "title": "Pourquoi {highlight}?",
+    "titleHighlight": "TrackShip",
+    "subtitle": "Suivi de colis professionnel avec toutes les fonctionnalités dont vous avez besoin",
+    "realtime": {
+      "title": "Suivi en temps réel",
+      "description": "Recevez des mises à jour instantanées sur le statut de votre envoi avec des informations de localisation précises."
+    },
+    "multiCarrier": {
+      "title": "Support multi-transporteurs",
+      "description": "Suivez les colis de plus de 50 transporteurs différents dans le monde entier en un seul endroit."
+    },
+    "notifications": {
+      "title": "Notifications intelligentes",
+      "description": "Restez informé avec des notifications par e-mail et push à chaque changement de statut."
+    },
+    "history": {
+      "title": "Historique détaillé",
+      "description": "Timeline complète avec tous les événements, horodatages et localisations de votre envoi."
+    },
+    "multiple": {
+      "title": "Suivi multiple",
+      "description": "Gérez et suivez plusieurs envois simultanément avec notre tableau de bord intuitif."
+    },
+    "secure": {
+      "title": "Sécurisé et privé",
+      "description": "Vos données sont en sécurité avec nous. Nous respectons votre vie privée et protégeons vos informations."
+    }
+  },
+  "carriers": {
+    "title": "Transporteurs supportés",
+    "subtitle": "Suivez les colis de plus de 50 services de transport mondiaux et régionaux",
+    "more": "+ de nombreux autres transporteurs dans le monde"
+  },
+  "stats": {
+    "title": "Des chiffres qui parlent d'eux-mêmes",
+    "subtitle": "Des milliers d'utilisateurs font confiance à notre service quotidiennement",
+    "dailyTracking": "Colis suivis quotidiennement",
+    "countries": "Pays couverts",
+    "carriers": "Transporteurs",
+    "accuracy": "Précision"
+  },
+  "cta": {
+    "title": "Prêt à suivre vos colis?",
+    "subtitle": "Commencez gratuitement maintenant et recevez des mises à jour en temps réel pour tous vos envois",
+    "trackNow": "Suivre maintenant",
+    "learnMore": "En savoir plus",
+    "noCreditCard": "Aucune carte de crédit requise",
+    "instantSetup": "Configuration instantanée",
+    "cancelAnytime": "Annulation à tout moment"
+  },
+  "footer": {
+    "description": "Suivez vos colis en temps réel, partout dans le monde.",
+    "newsletter": {
+      "title": "S'abonner à la newsletter",
+      "description": "Recevez des mises à jour sur vos envois et les nouvelles fonctionnalités.",
+      "placeholder": "votre@email.fr",
+      "button": "S'abonner"
+    },
+    "about": {
+      "title": "À propos",
+      "aboutUs": "À propos de nous",
+      "careers": "Carrières",
+      "press": "Presse",
+      "blog": "Blog"
+    },
+    "services": {
+      "title": "Services",
+      "tracking": "Suivi de colis",
+      "calculator": "Calculateur d'expédition",
+      "api": "API",
+      "integration": "Intégration"
+    },
+    "support": {
+      "title": "Support",
+      "helpCenter": "Centre d'aide",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "status": "Statut"
+    },
+    "legal": {
+      "title": "Légal",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'utilisation",
+      "imprint": "Mentions légales",
+      "cookies": "Cookies"
+    },
+    "copyright": "© {year} {appName}. Tous droits réservés.",
+    "madeWith": "Fait avec ❤️ pour un meilleur suivi de colis"
+  },
+  "errors": {
+    "invalidTracking": "Numéro de suivi invalide",
+    "minLength": "Le numéro de suivi doit contenir au moins {min} caractères",
+    "maxLength": "Le numéro de suivi ne peut pas dépasser {max} caractères",
+    "alphanumeric": "Le numéro de suivi ne peut contenir que des lettres, des chiffres et des tirets",
+    "notFound": "Envoi non trouvé",
+    "serverError": "Une erreur s'est produite. Veuillez réessayer plus tard."
+  },
+  "status": {
+    "orderReceived": "Commande reçue",
+    "processing": "En cours de traitement",
+    "pickedUp": "Pris en charge",
+    "inTransit": "En transit",
+    "customs": "En douane",
+    "outForDelivery": "En cours de livraison",
+    "delivered": "Livré",
+    "exception": "Problème"
+  }
+}

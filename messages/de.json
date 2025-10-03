@@ -1,0 +1,133 @@
+{
+  "app": {
+    "name": "TrackShip",
+    "description": "Verfolgen Sie Ihre Pakete in Echtzeit, überall auf der Welt"
+  },
+  "nav": {
+    "home": "Startseite",
+    "track": "Verfolgen",
+    "services": "Services",
+    "pricing": "Preise",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "signup": "Registrieren"
+  },
+  "hero": {
+    "title": "Verfolgen Sie Ihre {highlight} in Echtzeit",
+    "titleHighlight": "Pakete",
+    "subtitle": "Intelligentes Multi-Carrier-Tracking mit sofortigen Updates aus über 200 Ländern.",
+    "searchPlaceholder": "Geben Sie Ihre Sendungsnummer ein (z.B. 1Z999AA10123456784)",
+    "searchButton": "Verfolgen",
+    "badge1": "Live Updates",
+    "badge2": "50+ Carriers",
+    "badge3": "🌍 200+ Länder"
+  },
+  "features": {
+    "title": "Warum {highlight}?",
+    "titleHighlight": "TrackShip",
+    "subtitle": "Professionelles Paket-Tracking mit allen Features, die Sie brauchen",
+    "realtime": {
+      "title": "Echtzeitverfolgung",
+      "description": "Erhalten Sie sofortige Updates über den Status Ihrer Sendung mit präzisen Standortinformationen."
+    },
+    "multiCarrier": {
+      "title": "Multi-Carrier-Support",
+      "description": "Verfolgen Sie Pakete von über 50 verschiedenen Transportdiensten weltweit an einem Ort."
+    },
+    "notifications": {
+      "title": "Intelligente Benachrichtigungen",
+      "description": "Bleiben Sie informiert mit E-Mail- und Push-Benachrichtigungen bei jedem Statuswechsel."
+    },
+    "history": {
+      "title": "Detaillierter Verlauf",
+      "description": "Komplette Timeline mit allen Ereignissen, Zeitstempeln und Standorten Ihrer Sendung."
+    },
+    "multiple": {
+      "title": "Mehrfachverfolgung",
+      "description": "Verwalten und verfolgen Sie mehrere Sendungen gleichzeitig mit unserer intuitiven Dashboard."
+    },
+    "secure": {
+      "title": "Sicher & Privat",
+      "description": "Ihre Daten sind bei uns sicher. Wir respektieren Ihre Privatsphäre und schützen Ihre Informationen."
+    }
+  },
+  "carriers": {
+    "title": "Unterstützte Versanddienstleister",
+    "subtitle": "Verfolgen Sie Pakete von über 50 globalen und regionalen Transportdiensten",
+    "more": "+ viele weitere Versanddienstleister weltweit"
+  },
+  "stats": {
+    "title": "Zahlen, die für sich sprechen",
+    "subtitle": "Tausende von Nutzern vertrauen täglich auf unseren Service",
+    "dailyTracking": "Pakete täglich verfolgt",
+    "countries": "Länder abgedeckt",
+    "carriers": "Versanddienstleister",
+    "accuracy": "Genauigkeit"
+  },
+  "cta": {
+    "title": "Bereit, Ihre Pakete zu verfolgen?",
+    "subtitle": "Beginnen Sie jetzt kostenlos und erhalten Sie Echtzeit-Updates für alle Ihre Sendungen",
+    "trackNow": "Jetzt verfolgen",
+    "learnMore": "Mehr erfahren",
+    "noCreditCard": "Keine Kreditkarte erforderlich",
+    "instantSetup": "Sofortige Einrichtung",
+    "cancelAnytime": "Jederzeit kündbar"
+  },
+  "footer": {
+    "description": "Verfolgen Sie Ihre Pakete in Echtzeit, überall auf der Welt.",
+    "newsletter": {
+      "title": "Newsletter abonnieren",
+      "description": "Erhalten Sie Updates zu Ihren Sendungen und neue Features.",
+      "placeholder": "ihre@email.de",
+      "button": "Abonnieren"
+    },
+    "about": {
+      "title": "Über uns",
+      "aboutUs": "Über uns",
+      "careers": "Karriere",
+      "press": "Presse",
+      "blog": "Blog"
+    },
+    "services": {
+      "title": "Services",
+      "tracking": "Sendungsverfolgung",
+      "calculator": "Versandrechner",
+      "api": "API",
+      "integration": "Integration"
+    },
+    "support": {
+      "title": "Support",
+      "helpCenter": "Hilfe-Center",
+      "faq": "FAQ",
+      "contact": "Kontakt",
+      "status": "Status"
+    },
+    "legal": {
+      "title": "Rechtliches",
+      "privacy": "Datenschutz",
+      "terms": "AGB",
+      "imprint": "Impressum",
+      "cookies": "Cookies"
+    },
+    "copyright": "© {year} {appName}. Alle Rechte vorbehalten.",
+    "madeWith": "Mit ❤️ entwickelt für besseres Paket-Tracking"
+  },
+  "errors": {
+    "invalidTracking": "Ungültige Sendungsnummer",
+    "minLength": "Die Sendungsnummer muss mindestens {min} Zeichen enthalten",
+    "maxLength": "Die Sendungsnummer darf nicht mehr als {max} Zeichen enthalten",
+    "alphanumeric": "Die Sendungsnummer darf nur Buchstaben, Zahlen und Bindestriche enthalten",
+    "notFound": "Sendung nicht gefunden",
+    "serverError": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."
+  },
+  "status": {
+    "orderReceived": "Bestellung eingegangen",
+    "processing": "In Bearbeitung",
+    "pickedUp": "Abgeholt",
+    "inTransit": "Unterwegs",
+    "customs": "Im Zoll",
+    "outForDelivery": "Wird zugestellt",
+    "delivered": "Zugestellt",
+    "exception": "Problem"
+  }
+}
