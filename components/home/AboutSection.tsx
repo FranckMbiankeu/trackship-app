@@ -27,11 +27,11 @@ export default function AboutSection() {
           <div>
             <span className="text-[var(--primary)] uppercase text-sm font-semibold tracking-wide">About Us</span>
             <h2 className="text-3xl md:text-4xl font-bold text-[var(--secondary)] mt-2 mb-6">
-              The Best Moving Company In The Country
+              The Best Tracking Platform In The World
             </h2>
             <p className="text-gray-600 mb-8">
-              Easy Shipment is the best shipping company for all items moving around the world.
-              We provide professional and reliable services for residential and commercial needs.
+              TrackShip is the best tracking platform for all your parcels around the world.
+              We provide real-time tracking and reliable information for all your shipments.
             </p>
 
             {/* Feature Boxes */}

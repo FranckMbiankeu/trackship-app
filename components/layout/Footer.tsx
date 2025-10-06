@@ -6,10 +6,10 @@ export default function Footer() {
           {/* Brand Column */}
           <div>
             <h3 className="text-2xl font-bold mb-4">
-              <span className="text-[var(--primary)]">Easy</span> Shipment
+              <span className="text-[var(--primary)]">Track</span>Ship
             </h3>
             <p className="text-gray-300">
-              Easy Shipment is the best shipping company for all items moving around the world.
+              TrackShip is the best tracking platform for all your parcels around the world.
             </p>
           </div>
 
@@ -42,7 +42,7 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-300">
               <li>📞 +44 (740) 0497-074</li>
-              <li>✉️ support@easy-shipment.com</li>
+              <li>✉️ support@trackship.com</li>
               <li>🕐 08:00 AM - 21:00 PM</li>
             </ul>
           </div>
@@ -50,7 +50,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-gray-600 mt-8 pt-6 text-center text-gray-400">
-          <p>&copy; 2025 Easy Shipment. All rights reserved.</p>
+          <p>&copy; 2025 TrackShip. All rights reserved.</p>
         </div>
       </div>
     </footer>
