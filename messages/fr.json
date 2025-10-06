@@ -1,0 +1,119 @@
+{
+  "header": {
+    "phone": "+44 (740) 0497-074",
+    "email": "support@trackship.com",
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "trackButton": "SUIVRE COLIS"
+  },
+  "hero": {
+    "title": "Suivez Vos Colis",
+    "titleHighlight": "Partout, À Tout Moment",
+    "subtitle": "Suivi en temps réel pour",
+    "carriers": "50+ transporteurs",
+    "worldwide": "dans le monde",
+    "features": {
+      "instant": "Mises à Jour Instantanées",
+      "secure": "Suivi Sécurisé",
+      "accuracy": "99,9% de Précision"
+    },
+    "placeholder": "Entrez votre numéro de suivi (ex: 1Z999AA10123456784)",
+    "trackButton": "SUIVRE MAINTENANT",
+    "popularCarriers": "Transporteurs populaires:"
+  },
+  "about": {
+    "label": "À Propos",
+    "title": "La Meilleure Plateforme de Suivi au Monde",
+    "description": "TrackShip est la meilleure plateforme de suivi pour tous vos colis dans le monde entier.",
+    "features": {
+      "estimate": {
+        "title": "Estimation Gratuite",
+        "desc": "Obtenez un devis gratuit pour votre envoi"
+      },
+      "tracking": {
+        "title": "Suivi en Temps Réel",
+        "desc": "Suivez vos colis 24h/24 et 7j/7"
+      },
+      "secure": {
+        "title": "Sûr et Sécurisé",
+        "desc": "Vos données sont protégées"
+      }
+    },
+    "form": {
+      "title": "Envoyez un Message",
+      "name": "Votre Nom",
+      "subject": "Sujet",
+      "email": "Votre Email",
+      "phone": "Votre Téléphone",
+      "comment": "Votre Commentaire",
+      "submit": "Envoyer le Message"
+    }
+  },
+  "services": {
+    "label": "Nos Services",
+    "title": "Services que Nous Offrons",
+    "items": {
+      "worldMoving": {
+        "title": "Déménagement Mondial",
+        "desc": "Livraison mondiale en 5 jours ouvrables"
+      },
+      "storage": {
+        "title": "Unités de Stockage",
+        "desc": "Stockage pour petits et grands articles"
+      },
+      "kits": {
+        "title": "Kits de Déménagement",
+        "desc": "Matériaux d'emballage professionnels"
+      },
+      "longDistance": {
+        "title": "Déménagement Longue Distance",
+        "desc": "Expédition internationale et interétatique"
+      },
+      "boxDelivery": {
+        "title": "Livraison de Colis",
+        "desc": "Emballage personnalisé selon la taille"
+      },
+      "loading": {
+        "title": "Chargement / Déchargement",
+        "desc": "Service de livraison porte-à-porte"
+      }
+    }
+  },
+  "stats": {
+    "projectCompleted": "Projets Terminés",
+    "packagesDelivered": "Colis Livrés",
+    "commercialGoods": "Marchandises Commerciales",
+    "onTime": "Livrés à Temps"
+  },
+  "partners": {
+    "label": "nos partenaires",
+    "title": "Plus de 150 Emplacements Partenaires dans le Monde"
+  },
+  "footer": {
+    "description": "TrackShip est la meilleure plateforme de suivi pour tous vos colis dans le monde entier.",
+    "support": {
+      "title": "Support",
+      "faq": "FAQ",
+      "services": "Services",
+      "contact": "Contact",
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions Générales"
+    },
+    "services": {
+      "title": "Nos Services",
+      "residential": "Déménagement Résidentiel",
+      "corporate": "Relocalisation d'Entreprise",
+      "international": "Déménagement International",
+      "auto": "Transport Automobile",
+      "packing": "Emballage & Déballage"
+    },
+    "contact": {
+      "title": "Contact"
+    },
+    "copyright": "2025 TrackShip. Tous droits réservés."
+  }
+}

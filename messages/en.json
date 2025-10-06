@@ -1,0 +1,119 @@
+{
+  "header": {
+    "phone": "+44 (740) 0497-074",
+    "email": "support@trackship.com",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "trackButton": "TRACK PARCEL"
+  },
+  "hero": {
+    "title": "Track Your Parcels",
+    "titleHighlight": "Anywhere, Anytime",
+    "subtitle": "Real-time tracking for",
+    "carriers": "50+ carriers",
+    "worldwide": "worldwide",
+    "features": {
+      "instant": "Instant Updates",
+      "secure": "Secure Tracking",
+      "accuracy": "99.9% Accuracy"
+    },
+    "placeholder": "Enter your tracking number (e.g., 1Z999AA10123456784)",
+    "trackButton": "TRACK NOW",
+    "popularCarriers": "Popular carriers:"
+  },
+  "about": {
+    "label": "About Us",
+    "title": "The Best Tracking Platform In The World",
+    "description": "TrackShip is the best tracking platform for all your parcels around the world.",
+    "features": {
+      "estimate": {
+        "title": "Free Estimate",
+        "desc": "Get a free quote for your shipment"
+      },
+      "tracking": {
+        "title": "Real-Time Tracking",
+        "desc": "Track your parcels 24/7"
+      },
+      "secure": {
+        "title": "Secure & Safe",
+        "desc": "Your data is protected"
+      }
+    },
+    "form": {
+      "title": "Send A Message",
+      "name": "Your Name",
+      "subject": "Subject",
+      "email": "Your Email",
+      "phone": "Your Phone",
+      "comment": "Your Comment",
+      "submit": "Send Message"
+    }
+  },
+  "services": {
+    "label": "Our Services",
+    "title": "Services We Provide",
+    "items": {
+      "worldMoving": {
+        "title": "World Moving",
+        "desc": "Worldwide delivery within 5 business days"
+      },
+      "storage": {
+        "title": "Storage Units",
+        "desc": "Storage for small and large items"
+      },
+      "kits": {
+        "title": "Moving Kits",
+        "desc": "Professional packing materials"
+      },
+      "longDistance": {
+        "title": "Long Distance Moving",
+        "desc": "International and interstate shipping"
+      },
+      "boxDelivery": {
+        "title": "Box Delivery",
+        "desc": "Custom packaging according to size"
+      },
+      "loading": {
+        "title": "Loading / Unloading",
+        "desc": "Door-to-door delivery service"
+      }
+    }
+  },
+  "stats": {
+    "projectCompleted": "Project Completed",
+    "packagesDelivered": "Packages Delivered",
+    "commercialGoods": "Commercial Goods",
+    "onTime": "Delivered On Time"
+  },
+  "partners": {
+    "label": "our partners",
+    "title": "Over 150+ Partners Locations In The World"
+  },
+  "footer": {
+    "description": "TrackShip is the best tracking platform for all your parcels around the world.",
+    "support": {
+      "title": "Support",
+      "faq": "FAQ's",
+      "services": "Services",
+      "contact": "Contact",
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions"
+    },
+    "services": {
+      "title": "Our Services",
+      "residential": "Residential Moving",
+      "corporate": "Corporate Relocation",
+      "international": "International Move",
+      "auto": "Auto Transport",
+      "packing": "Packing & Unpacking"
+    },
+    "contact": {
+      "title": "Contact"
+    },
+    "copyright": "2025 TrackShip. All rights reserved."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "header": {
+    "phone": "+44 (740) 0497-074",
+    "email": "support@trackship.com",
+    "nav": {
+      "home": "Startseite",
+      "about": "Über uns",
+      "services": "Dienstleistungen",
+      "contact": "Kontakt"
+    },
+    "trackButton": "PAKET VERFOLGEN"
+  },
+  "hero": {
+    "title": "Verfolgen Sie Ihre Pakete",
+    "titleHighlight": "Überall, Jederzeit",
+    "subtitle": "Echtzeit-Verfolgung für",
+    "carriers": "50+ Spediteure",
+    "worldwide": "weltweit",
+    "features": {
+      "instant": "Sofortige Updates",
+      "secure": "Sichere Verfolgung",
+      "accuracy": "99,9% Genauigkeit"
+    },
+    "placeholder": "Geben Sie Ihre Sendungsnummer ein (z.B. 1Z999AA10123456784)",
+    "trackButton": "JETZT VERFOLGEN",
+    "popularCarriers": "Beliebte Spediteure:"
+  },
+  "about": {
+    "label": "Über Uns",
+    "title": "Die Beste Tracking-Plattform der Welt",
+    "description": "TrackShip ist die beste Tracking-Plattform für alle Ihre Pakete weltweit.",
+    "features": {
+      "estimate": {
+        "title": "Kostenvoranschlag",
+        "desc": "Erhalten Sie ein kostenloses Angebot"
+      },
+      "tracking": {
+        "title": "Echtzeit-Verfolgung",
+        "desc": "Verfolgen Sie Ihre Pakete rund um die Uhr"
+      },
+      "secure": {
+        "title": "Sicher & Geschützt",
+        "desc": "Ihre Daten sind geschützt"
+      }
+    },
+    "form": {
+      "title": "Nachricht Senden",
+      "name": "Ihr Name",
+      "subject": "Betreff",
+      "email": "Ihre E-Mail",
+      "phone": "Ihre Telefonnummer",
+      "comment": "Ihr Kommentar",
+      "submit": "Nachricht Senden"
+    }
+  },
+  "services": {
+    "label": "Unsere Dienstleistungen",
+    "title": "Dienstleistungen, die Wir Anbieten",
+    "items": {
+      "worldMoving": {
+        "title": "Weltweiter Umzug",
+        "desc": "Weltweite Lieferung innerhalb von 5 Werktagen"
+      },
+      "storage": {
+        "title": "Lagereinheiten",
+        "desc": "Lagerung für kleine und große Artikel"
+      },
+      "kits": {
+        "title": "Umzugssets",
+        "desc": "Professionelle Verpackungsmaterialien"
+      },
+      "longDistance": {
+        "title": "Fernumzug",
+        "desc": "Internationaler und zwischenstaatlicher Versand"
+      },
+      "boxDelivery": {
+        "title": "Paketlieferung",
+        "desc": "Individuelle Verpackung nach Größe"
+      },
+      "loading": {
+        "title": "Be- / Entladen",
+        "desc": "Tür-zu-Tür-Lieferservice"
+      }
+    }
+  },
+  "stats": {
+    "projectCompleted": "Projekte Abgeschlossen",
+    "packagesDelivered": "Pakete Geliefert",
+    "commercialGoods": "Kommerzielle Waren",
+    "onTime": "Pünktlich Geliefert"
+  },
+  "partners": {
+    "label": "unsere Partner",
+    "title": "Über 150 Partnerstandorte Weltweit"
+  },
+  "footer": {
+    "description": "TrackShip ist die beste Tracking-Plattform für alle Ihre Pakete weltweit.",
+    "support": {
+      "title": "Support",
+      "faq": "FAQ",
+      "services": "Dienstleistungen",
+      "contact": "Kontakt",
+      "privacy": "Datenschutz",
+      "terms": "Geschäftsbedingungen"
+    },
+    "services": {
+      "title": "Unsere Dienstleistungen",
+      "residential": "Wohnungsumzug",
+      "corporate": "Firmenumzug",
+      "international": "Internationaler Umzug",
+      "auto": "Autotransport",
+      "packing": "Verpacken & Auspacken"
+    },
+    "contact": {
+      "title": "Kontakt"
+    },
+    "copyright": "2025 TrackShip. Alle Rechte vorbehalten."
+  }
+}
